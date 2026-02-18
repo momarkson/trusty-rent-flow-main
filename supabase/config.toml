@@ -1,0 +1,4 @@
+project_id = "xyyowwircmlteclxwotb"
+
+[functions.rent-reminders]
+verify_jwt = false
